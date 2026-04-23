@@ -1,0 +1,6 @@
+to greet someone
+  return `Hello, ${someone}`
+
+make names as ["Ari", "Bea"]
+for each person in names
+  do console.log(greet(person))

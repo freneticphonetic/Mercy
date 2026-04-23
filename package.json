@@ -1,0 +1,20 @@
+{
+  "name": "mercy",
+  "version": "0.1.0",
+  "description": "Mercy v0 scaffold: a humane, prose-shaped language that compiles to JavaScript",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "compile:examples": "node dist/cli.js examples/hello.mercy --out examples/hello.compiled.js && node dist/cli.js examples/control-flow.mercy --out examples/control-flow.compiled.js",
+    "check": "npm run build && npm test"
+  },
+  "bin": {
+    "mercy": "dist/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.5",
+    "typescript": "^5.7.3",
+    "vitest": "^3.2.4"
+  }
+}
