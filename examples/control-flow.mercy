@@ -1,0 +1,13 @@
+set total as 0
+for each value in [1, 2, 3]
+  increase total by value
+
+if total > 3
+  do console.log("total is", total)
+otherwise
+  do console.log("small")
+
+try
+  do mightFail()
+if that fails
+  do console.error("failed", error)
